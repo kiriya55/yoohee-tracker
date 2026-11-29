@@ -40,7 +40,8 @@
         687,
         686,
         685,
-        646,
+        684,
+        689,
         620,
         521,
         467,
@@ -3823,6 +3824,11 @@
           "source": "mcc-wiki",
           "url": "https://gf2.mcc.wiki/doll/AgentSSR"
         },
+        "en": {
+          "value": "Agent",
+          "source": "gfl2.help-characters",
+          "url": "https://gfl2.help/en/characters"
+        },
         "jp": {
           "value": "エージェント",
           "source": "wikiru-detail",
@@ -3830,7 +3836,7 @@
         }
       },
       "server": "haoplay",
-      "verifiedAt": "2026-10-11T16:38:32.665Z",
+      "verifiedAt": "2026-11-29T19:12:39.133Z",
       "servers": [
         "dw-cn",
         "haoplay"
