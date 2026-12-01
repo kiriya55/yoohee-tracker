@@ -3874,12 +3874,19 @@
         },
         "sourcePage": "https://dandegate.net/dolls/Colphne%20Doppelganger"
       },
-      "aliases": [],
+      "aliases": [
+        "ColphneDoppelgaenger"
+      ],
       "nameSources": {
         "cn": {
           "value": "寇尔芙·镜刻",
           "source": "mcc-wiki",
           "url": "https://gf2.mcc.wiki/doll/ColphneDoppelgaengerSSR"
+        },
+        "en": {
+          "value": "Colphne: Doppelgaenger",
+          "source": "gfl2.help-characters",
+          "url": "https://gfl2.help/en/characters"
         },
         "jp": {
           "value": "コルフェン・ドッペルゲンガー",
@@ -3888,12 +3895,12 @@
         }
       },
       "server": "haoplay",
-      "verifiedAt": "2026-09-22T15:31:08.883Z",
+      "verifiedAt": "2026-12-01T00:02:36.164Z",
       "servers": [
         "dw-cn",
         "haoplay"
       ],
-      "en": "ColphneDoppelgaenger",
+      "en": "Colphne: Doppelgaenger",
       "jp": "コルフェン・ドッペルゲンガー",
       "localIcon": "/images/doll/Avatar_Head_ColphneDoppelgaengerSSR.png"
     },

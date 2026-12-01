@@ -468,8 +468,11 @@
     "code": "ColphneDoppelgaengerSSR",
     "type": "doll",
     "cn": "寇尔芙·镜刻",
-    "en": "ColphneDoppelgaenger",
-    "jp": "コルフェン・ドッペルゲンガー"
+    "en": "Colphne: Doppelgaenger",
+    "jp": "コルフェン・ドッペルゲンガー",
+    "aliases": [
+      "ColphneDoppelgaenger"
+    ]
   },
   "1085": {
     "code": "IglaSSR",
