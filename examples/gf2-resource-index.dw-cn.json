@@ -40,7 +40,6 @@
         687,
         686,
         685,
-        684,
         689,
         620,
         521,
@@ -3940,6 +3939,11 @@
           "source": "mcc-wiki",
           "url": "https://gf2.mcc.wiki/doll/IglaSSR"
         },
+        "en": {
+          "value": "Igla",
+          "source": "gfl2.help-characters",
+          "url": "https://gfl2.help/en/characters"
+        },
         "jp": {
           "value": "イグラ",
           "source": "wikiru-detail",
@@ -3947,7 +3951,7 @@
         }
       },
       "server": "haoplay",
-      "verifiedAt": "2026-10-13T18:16:34.754Z",
+      "verifiedAt": "2026-12-02T08:57:09.943Z",
       "servers": [
         "dw-cn",
         "haoplay"
@@ -3992,6 +3996,11 @@
           "source": "mcc-wiki",
           "url": "https://gf2.mcc.wiki/doll/DestroyerSSR"
         },
+        "en": {
+          "value": "Destroyer",
+          "source": "gfl2.help-characters",
+          "url": "https://gfl2.help/en/characters"
+        },
         "jp": {
           "value": "デストロイヤー",
           "source": "wikiru-detail",
@@ -3999,7 +4008,7 @@
         }
       },
       "server": "haoplay",
-      "verifiedAt": "2026-11-03T18:24:46.285Z",
+      "verifiedAt": "2026-12-02T08:57:09.943Z",
       "servers": [
         "dw-cn",
         "haoplay"
@@ -4027,6 +4036,11 @@
           "value": "卡萝",
           "source": "mcc-wiki",
           "url": "https://gf2.mcc.wiki/doll/KuroSSR"
+        },
+        "en": {
+          "value": "Kuro",
+          "source": "gfl2.help-characters",
+          "url": "https://gfl2.help/en/characters"
         },
         "jp": {
           "value": "クロ",

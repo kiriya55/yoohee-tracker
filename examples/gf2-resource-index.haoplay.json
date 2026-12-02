@@ -2,7 +2,7 @@
   "format": "gf2-resource-index",
   "version": 1,
   "source": "exilium-events-and-mcc-wiki",
-  "generatedAt": "2026-11-26T20:09:40.010Z",
+  "generatedAt": "2026-12-02T08:57:09.943Z",
   "servers": [
     "haoplay"
   ],
@@ -33,7 +33,6 @@
         687,
         686,
         685,
-        684,
         689,
         620,
         521,
@@ -3901,7 +3900,9 @@
         },
         "sourcePage": "https://dandegate.net/dolls/Colphne%20Doppelganger"
       },
-      "aliases": [],
+      "aliases": [
+        "ColphneDoppelgaenger"
+      ],
       "nameSources": {
         "cn": {
           "value": "寇尔芙·镜刻",
@@ -3910,12 +3911,12 @@
         }
       },
       "server": "haoplay",
-      "verifiedAt": "2026-09-22T15:31:08.883Z",
+      "verifiedAt": "2026-12-02T08:57:09.943Z",
       "servers": [
         "dw-cn",
         "haoplay"
       ],
-      "en": "ColphneDoppelgaenger",
+      "en": "Colphne: Doppelgaenger",
       "jp": "コルフェン・ドッペルゲンガー",
       "localIcon": "/images/doll/Avatar_Head_ColphneDoppelgaengerSSR.png"
     },

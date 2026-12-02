@@ -1129,6 +1129,11 @@
       "source": "mcc-wiki",
       "url": "https://gf2.mcc.wiki/doll/IglaSSR"
     },
+    "en": {
+      "value": "Igla",
+      "source": "gfl2.help-characters",
+      "url": "https://gfl2.help/en/characters"
+    },
     "jp": {
       "value": "イグラ",
       "source": "wikiru-detail",
@@ -1141,6 +1146,11 @@
       "source": "mcc-wiki",
       "url": "https://gf2.mcc.wiki/doll/DestroyerSSR"
     },
+    "en": {
+      "value": "Destroyer",
+      "source": "gfl2.help-characters",
+      "url": "https://gfl2.help/en/characters"
+    },
     "jp": {
       "value": "デストロイヤー",
       "source": "wikiru-detail",
@@ -1152,6 +1162,11 @@
       "value": "卡萝",
       "source": "mcc-wiki",
       "url": "https://gf2.mcc.wiki/doll/KuroSSR"
+    },
+    "en": {
+      "value": "Kuro",
+      "source": "gfl2.help-characters",
+      "url": "https://gfl2.help/en/characters"
     },
     "jp": {
       "value": "クロ",
