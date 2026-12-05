@@ -41,6 +41,8 @@
         686,
         685,
         689,
+        683,
+        682,
         620,
         521,
         467,
@@ -50,6 +52,7 @@
         28,
         27,
         14,
+        726,
         711,
         710,
         707,
@@ -11624,6 +11627,16 @@
       "source": "exilium"
     },
     {
+      "key": "haoplay:726",
+      "server": "haoplay",
+      "poolId": 726,
+      "name": "VTUBER STREAM WEEK",
+      "startTime": "2026-12-05T06:00:00.000Z",
+      "endTime": "2027-12-15T15:00:00.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
       "key": "haoplay:gfl2:2024-12-03:2024-12-25:suomi,ullrid",
       "server": "haoplay",
       "poolType": 3,
@@ -12210,6 +12223,6 @@
       "source": "gfl2.help"
     }
   ],
-  "timesetHash": "f6e18377f2bea6a84f1f38caa25499e83b90aba66efde65c3dbbca0b39b23141",
-  "generatedAt": "2026-11-26T20:09:40.010Z"
+  "timesetHash": "f9bff499b2d82ed3cc0b97ad28d268c25ee928d5b0f6415586a98dfc9a1d484c",
+  "generatedAt": "2026-12-05T19:13:59.112Z"
 }

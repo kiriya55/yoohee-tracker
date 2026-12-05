@@ -2,7 +2,7 @@
   "format": "gf2-resource-index",
   "version": 1,
   "source": "exilium-events-and-mcc-wiki",
-  "generatedAt": "2026-12-02T08:57:09.943Z",
+  "generatedAt": "2026-12-05T19:13:59.112Z",
   "servers": [
     "haoplay"
   ],
@@ -34,6 +34,8 @@
         686,
         685,
         689,
+        683,
+        682,
         620,
         521,
         467,
@@ -43,6 +45,7 @@
         28,
         27,
         14,
+        726,
         711,
         710,
         707,
@@ -143,6 +146,16 @@
       "name": "[Iliad] Is Now Open!",
       "startTime": "2026-11-19T01:00:00.000Z",
       "endTime": "2026-12-30T10:59:59.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
+      "key": "haoplay:726",
+      "server": "haoplay",
+      "poolId": 726,
+      "name": "VTUBER STREAM WEEK",
+      "startTime": "2026-12-05T06:00:00.000Z",
+      "endTime": "2027-12-15T15:00:00.000Z",
       "upItemIds": [],
       "source": "exilium"
     },
@@ -733,7 +746,7 @@
       "source": "gfl2.help"
     }
   ],
-  "timesetHash": "46df00f2ae18c7800ebd742ff8326f4bce748b84b74cb05bf14b6397671e7bda",
+  "timesetHash": "d69137ca550594e8822535202474152cee3b659269543a8746379e3b8fa01d62",
   "items": {
     "1001": {
       "id": 1001,
