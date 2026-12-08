@@ -4058,10 +4058,11 @@
         "haoplay"
       ],
       "avatarPending": true,
-      "avatarPendingReason": "page_missing",
+      "avatarPendingReason": "avatar_missing",
       "avatarPendingSince": "2026-11-24T21:09:29.865Z",
       "en": "Kuro",
-      "jp": "クロ"
+      "jp": "クロ",
+      "avatarPendingPageUrl": "https://dandegate.net/dolls/Kuro"
     },
     "10001": {
       "id": 10001,
