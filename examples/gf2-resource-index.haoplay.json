@@ -2,7 +2,7 @@
   "format": "gf2-resource-index",
   "version": 1,
   "source": "exilium-events-and-mcc-wiki",
-  "generatedAt": "2026-12-08T22:21:46.235Z",
+  "generatedAt": "2026-12-10T01:28:21.942Z",
   "servers": [
     "haoplay"
   ],
@@ -12,24 +12,26 @@
       "newDolls": [],
       "newWeapons": [],
       "rateUpNames": [
-        "Koleda",
-        "OTs-14",
-        "Nikketa"
+        "Asteria",
+        "Soppo",
+        "Lainie"
       ],
       "sourceNoticeIds": [
+        725,
+        724,
+        723,
+        722,
+        721,
+        719,
+        720,
         701,
-        700,
-        699,
-        698,
         697,
         695,
-        693,
         692,
         688,
         691,
         690,
         687,
-        686,
         689,
         682,
         620,
@@ -41,15 +43,18 @@
         28,
         27,
         14,
+        733,
+        732,
+        727,
+        731,
+        730,
+        729,
+        728,
         726,
         711,
-        710,
         707,
         702,
         706,
-        704,
-        709,
-        708,
         703
       ]
     }
@@ -76,16 +81,6 @@
       "source": "exilium"
     },
     {
-      "key": "haoplay:704",
-      "server": "haoplay",
-      "poolId": 704,
-      "name": "Outfit - Immaculate Devotion",
-      "startTime": "2026-11-19T01:00:00.000Z",
-      "endTime": "2026-12-09T10:59:59.000Z",
-      "upItemIds": [],
-      "source": "exilium"
-    },
-    {
       "key": "haoplay:706",
       "server": "haoplay",
       "poolId": 706,
@@ -106,36 +101,6 @@
       "source": "exilium"
     },
     {
-      "key": "haoplay:708",
-      "server": "haoplay",
-      "poolId": 708,
-      "name": "Nikketa Is Rate Up!",
-      "startTime": "2026-11-19T01:00:00.000Z",
-      "endTime": "2026-12-09T10:59:59.000Z",
-      "upItemIds": [],
-      "source": "exilium"
-    },
-    {
-      "key": "haoplay:709",
-      "server": "haoplay",
-      "poolId": 709,
-      "name": "OTs-14 Is Rate Up!",
-      "startTime": "2026-11-19T01:00:00.000Z",
-      "endTime": "2026-12-09T10:59:59.000Z",
-      "upItemIds": [],
-      "source": "exilium"
-    },
-    {
-      "key": "haoplay:710",
-      "server": "haoplay",
-      "poolId": 710,
-      "name": "Koleda Is Rate Up!",
-      "startTime": "2026-11-19T01:00:00.000Z",
-      "endTime": "2026-12-09T10:59:59.000Z",
-      "upItemIds": [],
-      "source": "exilium"
-    },
-    {
       "key": "haoplay:711",
       "server": "haoplay",
       "poolId": 711,
@@ -152,6 +117,76 @@
       "name": "VTUBER STREAM WEEK",
       "startTime": "2026-12-05T06:00:00.000Z",
       "endTime": "2027-12-15T15:00:00.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
+      "key": "haoplay:727",
+      "server": "haoplay",
+      "poolId": 727,
+      "name": "The Great Elmo Patch-Up!",
+      "startTime": "2026-12-10T01:00:00.000Z",
+      "endTime": "2026-12-30T10:59:59.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
+      "key": "haoplay:728",
+      "server": "haoplay",
+      "poolId": 728,
+      "name": "Lainie Is Rate Up!",
+      "startTime": "2026-12-10T01:00:00.000Z",
+      "endTime": "2026-12-30T10:59:59.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
+      "key": "haoplay:729",
+      "server": "haoplay",
+      "poolId": 729,
+      "name": "Soppo Is Rate Up!",
+      "startTime": "2026-12-10T01:00:00.000Z",
+      "endTime": "2026-12-30T10:59:59.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
+      "key": "haoplay:730",
+      "server": "haoplay",
+      "poolId": 730,
+      "name": "Outfit - Fairy Princess",
+      "startTime": "2026-12-10T01:00:00.000Z",
+      "endTime": "2026-12-30T10:59:59.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
+      "key": "haoplay:731",
+      "server": "haoplay",
+      "poolId": 731,
+      "name": "Outfit - Down the Fox's Burrow",
+      "startTime": "2026-12-10T01:00:00.000Z",
+      "endTime": "2026-12-30T10:59:59.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
+      "key": "haoplay:732",
+      "server": "haoplay",
+      "poolId": 732,
+      "name": "Outfit - Ad Astra",
+      "startTime": "2026-12-10T01:00:00.000Z",
+      "endTime": "2026-12-30T10:59:59.000Z",
+      "upItemIds": [],
+      "source": "exilium"
+    },
+    {
+      "key": "haoplay:733",
+      "server": "haoplay",
+      "poolId": 733,
+      "name": "Asteria Is Rate Up!",
+      "startTime": "2026-12-10T01:00:00.000Z",
+      "endTime": "2026-12-30T10:59:59.000Z",
       "upItemIds": [],
       "source": "exilium"
     },
@@ -742,7 +777,7 @@
       "source": "gfl2.help"
     }
   ],
-  "timesetHash": "d69137ca550594e8822535202474152cee3b659269543a8746379e3b8fa01d62",
+  "timesetHash": "1fb9a3a053a025b9763b72c0e239ce5e0bb6d49ea1f53639d96e1ac9f950b738",
   "items": {
     "1001": {
       "id": 1001,
