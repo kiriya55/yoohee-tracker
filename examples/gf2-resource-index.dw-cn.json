@@ -3665,8 +3665,8 @@
         },
         "en": {
           "value": "Asteria",
-          "source": "gfl2.help-characters",
-          "url": "https://gfl2.help/en/characters"
+          "source": "gfl2.help",
+          "url": "https://gfl2.help/en/banners"
         },
         "jp": {
           "value": "アステリア",
@@ -3682,7 +3682,7 @@
       "iconUrl": "https://cdn.dandegate.net/dolls/asteria/8ee2a80e5b45bdca052a64e7d1e430392c8810f763aaa2393e79d42ebd61d07b.webp",
       "imageSource": "dandegate",
       "en": "Asteria",
-      "verifiedAt": "2026-11-18T19:23:14.686Z",
+      "verifiedAt": "2026-12-11T04:22:29.785Z",
       "jp": "アステリア"
     },
     "1081": {
@@ -11539,6 +11539,20 @@
       "source": "gfl2.help"
     },
     {
+      "key": "dw-cn:gfl2:2026-12-10:2026-12-30:asteria,soppo,lainie",
+      "server": "dw-cn",
+      "poolType": 3,
+      "name": "Asteria / Soppo / Lainie Is Rate Up!",
+      "startTime": "2026-12-10T00:00:00.000Z",
+      "endTime": "2026-12-30T23:59:59.999Z",
+      "upItemIds": [
+        1058,
+        1076,
+        1080
+      ],
+      "source": "gfl2.help"
+    },
+    {
       "key": "haoplay:702",
       "server": "haoplay",
       "poolId": 702,
@@ -12253,8 +12267,22 @@
         1069
       ],
       "source": "gfl2.help"
+    },
+    {
+      "key": "haoplay:gfl2:2026-12-10:2026-12-30:asteria,soppo,lainie",
+      "server": "haoplay",
+      "poolType": 3,
+      "name": "Asteria / Soppo / Lainie Is Rate Up!",
+      "startTime": "2026-12-10T00:00:00.000Z",
+      "endTime": "2026-12-30T23:59:59.999Z",
+      "upItemIds": [
+        1058,
+        1076,
+        1080
+      ],
+      "source": "gfl2.help"
     }
   ],
-  "timesetHash": "ad27d0eea763e1f4e600f00a60b3490a039b3cab8be95af06f4085711a00576a",
-  "generatedAt": "2026-12-10T01:28:21.942Z"
+  "timesetHash": "dfec3b53eee99d48a2f9931e2b1a0b6492d5a10a7332245c76a414998122b1f2",
+  "generatedAt": "2026-12-11T04:22:29.785Z"
 }

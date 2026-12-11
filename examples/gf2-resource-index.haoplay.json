@@ -2,7 +2,7 @@
   "format": "gf2-resource-index",
   "version": 1,
   "source": "exilium-events-and-mcc-wiki",
-  "generatedAt": "2026-12-10T01:28:21.942Z",
+  "generatedAt": "2026-12-11T04:22:29.785Z",
   "servers": [
     "haoplay"
   ],
@@ -189,6 +189,20 @@
       "endTime": "2026-12-30T10:59:59.000Z",
       "upItemIds": [],
       "source": "exilium"
+    },
+    {
+      "key": "haoplay:gfl2:2026-12-10:2026-12-30:asteria,soppo,lainie",
+      "server": "haoplay",
+      "poolType": 3,
+      "name": "Asteria / Soppo / Lainie Is Rate Up!",
+      "startTime": "2026-12-10T00:00:00.000Z",
+      "endTime": "2026-12-30T23:59:59.999Z",
+      "upItemIds": [
+        1058,
+        1076,
+        1080
+      ],
+      "source": "gfl2.help"
     },
     {
       "key": "haoplay:gfl2:2026-11-19:2026-12-09:koleda,ots14,nikketa",
@@ -777,7 +791,7 @@
       "source": "gfl2.help"
     }
   ],
-  "timesetHash": "1fb9a3a053a025b9763b72c0e239ce5e0bb6d49ea1f53639d96e1ac9f950b738",
+  "timesetHash": "f1a46b5c448c15963d7847e830781ce86e966ae7a54bf9d34c8a555a244676dc",
   "items": {
     "1001": {
       "id": 1001,
