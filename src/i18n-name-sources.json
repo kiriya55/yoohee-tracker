@@ -1174,6 +1174,13 @@
       "url": "https://dollsfrontline2.wikiru.jp/?%E3%82%AF%E3%83%AD"
     }
   },
+  "1090": {
+    "cn": {
+      "value": "莉丝贝特",
+      "source": "mcc-wiki",
+      "url": "https://gf2.mcc.wiki/doll/LisbethSSR"
+    }
+  },
   "10001": {
     "cn": {
       "value": "喧闹恶灵",
@@ -2678,6 +2685,27 @@
       "value": "阈限风暴",
       "source": "mcc-wiki",
       "url": "https://gf2.mcc.wiki/weapon/Weapon_Kuro_5"
+    }
+  },
+  "10901": {
+    "cn": {
+      "value": "旧式Kar98K",
+      "source": "mcc-wiki",
+      "url": "https://gf2.mcc.wiki/weapon/Weapon_Lisbeth_3"
+    }
+  },
+  "10902": {
+    "cn": {
+      "value": "Kar98K",
+      "source": "mcc-wiki",
+      "url": "https://gf2.mcc.wiki/weapon/Weapon_Lisbeth_4"
+    }
+  },
+  "10903": {
+    "cn": {
+      "value": "告死鸟",
+      "source": "mcc-wiki",
+      "url": "https://gf2.mcc.wiki/weapon/Weapon_Lisbeth_5"
     }
   },
   "11007": {

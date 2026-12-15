@@ -1149,6 +1149,12 @@
       "en": "Kuro",
       "jp": "クロ"
     },
+    "1090": {
+      "code": "LisbethSSR",
+      "cn": "莉丝贝特",
+      "type": "doll",
+      "en": "Lisbeth"
+    },
     "10001": {
       "code": "Weapon_BpHRssr001_5",
       "cn": "喧闹恶灵",
@@ -2378,6 +2384,24 @@
       "cn": "阈限风暴",
       "type": "weapon",
       "en": "Kuro"
+    },
+    "10901": {
+      "code": "Weapon_Lisbeth_3",
+      "cn": "旧式Kar98K",
+      "type": "weapon",
+      "en": "Lisbeth"
+    },
+    "10902": {
+      "code": "Weapon_Lisbeth_4",
+      "cn": "Kar98K",
+      "type": "weapon",
+      "en": "Lisbeth"
+    },
+    "10903": {
+      "code": "Weapon_Lisbeth_5",
+      "cn": "告死鸟",
+      "type": "weapon",
+      "en": "Lisbeth"
     },
     "11007": {
       "code": "Weapon_Blade_4",
