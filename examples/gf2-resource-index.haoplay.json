@@ -2,7 +2,7 @@
   "format": "gf2-resource-index",
   "version": 1,
   "source": "exilium-events-and-mcc-wiki",
-  "generatedAt": "2026-12-16T05:01:05.051Z",
+  "generatedAt": "2026-12-16T20:15:54.826Z",
   "servers": [
     "haoplay"
   ],
@@ -9465,7 +9465,9 @@
         "source": "mcc-wiki"
       },
       "localIcon": "/images/weapon/Weapon_Lisbeth_3_1024.png",
-      "aliases": [],
+      "aliases": [
+        "Lisbeth"
+      ],
       "nameSources": {
         "cn": {
           "value": "旧式Kar98K",
@@ -9479,7 +9481,7 @@
         "dw-cn",
         "haoplay"
       ],
-      "en": "Lisbeth"
+      "en": "Kar98K"
     },
     "10902": {
       "id": 10902,
@@ -9495,7 +9497,9 @@
         "source": "mcc-wiki"
       },
       "localIcon": "/images/weapon/Weapon_Lisbeth_4_1024.png",
-      "aliases": [],
+      "aliases": [
+        "Lisbeth"
+      ],
       "nameSources": {
         "cn": {
           "value": "Kar98K",
@@ -9509,7 +9513,7 @@
         "dw-cn",
         "haoplay"
       ],
-      "en": "Lisbeth"
+      "en": "Kar98K"
     },
     "10903": {
       "id": 10903,

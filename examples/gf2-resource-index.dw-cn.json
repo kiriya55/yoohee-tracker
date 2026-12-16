@@ -4086,12 +4086,28 @@
       "name": "Lisbeth",
       "cn": "莉丝贝特",
       "code": "LisbethSSR",
-      "iconUrl": "https://gf2.mcc.wiki/static/thumbnail/doll/Avatar_Half_LisbethSSR.png",
-      "imageSource": "mcc-wiki",
+      "iconUrl": "https://cdn.dandegate.net/dolls/lisbeth/ce4720fb2b9b0d90304799fda0e743c06e597dfd4957b234ccfced81c4beed55.webp",
+      "imageSource": "dandegate",
       "assetPath": "doll/Avatar_Head_LisbethSSR.png",
       "assetSource": {
-        "sourceUrl": "https://gf2.mcc.wiki/static/thumbnail/doll/Avatar_Half_LisbethSSR.png",
-        "source": "mcc-wiki"
+        "sourceUrl": "https://cdn.dandegate.net/dolls/lisbeth/ce4720fb2b9b0d90304799fda0e743c06e597dfd4957b234ccfced81c4beed55.webp",
+        "targetPath": "doll/Avatar_Head_LisbethSSR.png",
+        "localIcon": "/images/doll/Avatar_Head_LisbethSSR.png",
+        "source": "dandegate",
+        "transform": {
+          "format": "png",
+          "width": 128,
+          "height": 128,
+          "crop": {
+            "left": 36,
+            "top": 0,
+            "width": 440,
+            "height": 440,
+            "referenceWidth": 512,
+            "referenceHeight": 512
+          }
+        },
+        "sourcePage": "https://dandegate.net/dolls/Lisbeth"
       },
       "aliases": [],
       "nameSources": {
@@ -4112,11 +4128,8 @@
         "dw-cn",
         "haoplay"
       ],
-      "avatarPending": true,
-      "avatarPendingReason": "avatar_missing",
-      "avatarPendingPageUrl": "https://dandegate.net/dolls/Lisbeth",
-      "avatarPendingSince": "2026-12-15T08:37:33.696Z",
-      "en": "Lisbeth"
+      "en": "Lisbeth",
+      "localIcon": "/images/doll/Avatar_Head_LisbethSSR.png"
     },
     "10001": {
       "id": 10001,
