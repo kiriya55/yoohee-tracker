@@ -1179,6 +1179,11 @@
       "value": "莉丝贝特",
       "source": "mcc-wiki",
       "url": "https://gf2.mcc.wiki/doll/LisbethSSR"
+    },
+    "en": {
+      "value": "Lisbeth",
+      "source": "gfl2.help-characters",
+      "url": "https://gfl2.help/en/characters"
     }
   },
   "10001": {
@@ -2692,6 +2697,11 @@
       "value": "旧式Kar98K",
       "source": "mcc-wiki",
       "url": "https://gf2.mcc.wiki/weapon/Weapon_Lisbeth_3"
+    },
+    "en": {
+      "value": "Kar98K",
+      "source": "gfl2.help-weapons",
+      "url": "https://gfl2.help/en/weapons"
     }
   },
   "10902": {
@@ -2699,6 +2709,11 @@
       "value": "Kar98K",
       "source": "mcc-wiki",
       "url": "https://gf2.mcc.wiki/weapon/Weapon_Lisbeth_4"
+    },
+    "en": {
+      "value": "Kar98K",
+      "source": "gfl2.help-weapons",
+      "url": "https://gfl2.help/en/weapons"
     }
   },
   "10903": {

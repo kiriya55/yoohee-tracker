@@ -32,6 +32,7 @@
         719,
         720,
         718,
+        717,
         701,
         697,
         695,
@@ -4098,6 +4099,11 @@
           "value": "莉丝贝特",
           "source": "mcc-wiki",
           "url": "https://gf2.mcc.wiki/doll/LisbethSSR"
+        },
+        "en": {
+          "value": "Lisbeth",
+          "source": "gfl2.help-characters",
+          "url": "https://gfl2.help/en/characters"
         }
       },
       "server": "haoplay",
@@ -9752,12 +9758,19 @@
         "source": "mcc-wiki"
       },
       "localIcon": "/images/weapon/Weapon_Lisbeth_3_1024.png",
-      "aliases": [],
+      "aliases": [
+        "Lisbeth"
+      ],
       "nameSources": {
         "cn": {
           "value": "旧式Kar98K",
           "source": "mcc-wiki",
           "url": "https://gf2.mcc.wiki/weapon/Weapon_Lisbeth_3"
+        },
+        "en": {
+          "value": "Kar98K",
+          "source": "gfl2.help-weapons",
+          "url": "https://gfl2.help/en/weapons"
         }
       },
       "server": "haoplay",
@@ -9766,7 +9779,7 @@
         "dw-cn",
         "haoplay"
       ],
-      "en": "Lisbeth"
+      "en": "Kar98K"
     },
     "10902": {
       "id": 10902,
@@ -9782,12 +9795,19 @@
         "source": "mcc-wiki"
       },
       "localIcon": "/images/weapon/Weapon_Lisbeth_4_1024.png",
-      "aliases": [],
+      "aliases": [
+        "Lisbeth"
+      ],
       "nameSources": {
         "cn": {
           "value": "Kar98K",
           "source": "mcc-wiki",
           "url": "https://gf2.mcc.wiki/weapon/Weapon_Lisbeth_4"
+        },
+        "en": {
+          "value": "Kar98K",
+          "source": "gfl2.help-weapons",
+          "url": "https://gfl2.help/en/weapons"
         }
       },
       "server": "haoplay",
@@ -9796,7 +9816,7 @@
         "dw-cn",
         "haoplay"
       ],
-      "en": "Lisbeth"
+      "en": "Kar98K"
     },
     "10903": {
       "id": 10903,

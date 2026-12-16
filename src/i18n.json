@@ -2389,13 +2389,19 @@
       "code": "Weapon_Lisbeth_3",
       "cn": "旧式Kar98K",
       "type": "weapon",
-      "en": "Lisbeth"
+      "en": "Kar98K",
+      "aliases": [
+        "Lisbeth"
+      ]
     },
     "10902": {
       "code": "Weapon_Lisbeth_4",
       "cn": "Kar98K",
       "type": "weapon",
-      "en": "Lisbeth"
+      "en": "Kar98K",
+      "aliases": [
+        "Lisbeth"
+      ]
     },
     "10903": {
       "code": "Weapon_Lisbeth_5",
