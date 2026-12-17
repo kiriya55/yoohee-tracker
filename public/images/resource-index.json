@@ -33,6 +33,8 @@
         720,
         718,
         717,
+        715,
+        716,
         701,
         697,
         695,
@@ -41,7 +43,6 @@
         691,
         690,
         687,
-        689,
         682,
         620,
         521,
@@ -59,7 +60,6 @@
         730,
         729,
         728,
-        726,
         711,
         707,
         702,
@@ -11773,16 +11773,6 @@
       "source": "exilium"
     },
     {
-      "key": "haoplay:726",
-      "server": "haoplay",
-      "poolId": 726,
-      "name": "VTUBER STREAM WEEK",
-      "startTime": "2026-12-05T06:00:00.000Z",
-      "endTime": "2027-12-15T15:00:00.000Z",
-      "upItemIds": [],
-      "source": "exilium"
-    },
-    {
       "key": "haoplay:727",
       "server": "haoplay",
       "poolId": 727,
@@ -12453,6 +12443,6 @@
       "source": "gfl2.help"
     }
   ],
-  "timesetHash": "dfec3b53eee99d48a2f9931e2b1a0b6492d5a10a7332245c76a414998122b1f2",
-  "generatedAt": "2026-12-15T08:37:28.340Z"
+  "timesetHash": "d9a32120d2585f59c6c472c0cc18ab11eaa80412d420e355b315635cc7d4da0c",
+  "generatedAt": "2026-12-17T17:12:30.264Z"
 }
